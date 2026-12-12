@@ -19,7 +19,8 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary">
 
-<link rel="icon" type="image/png" href="./IMG_20260917_113443_783.png">
+<link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./logo.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +33,7 @@
     "name": "Boburbek Akramov",
     "alternateName": "Akramov Boburbek Hayotbek o‘g‘li",
     "jobTitle": "AI & Computer Vision Engineer",
-    "email": "mailto:akromovbobur66@gmail.com",
+    "email": "akromovbobur66@gmail.com",
     "telephone": "+998934118955",
     "address": { "@type": "PostalAddress", "addressLocality": "Andijan", "addressCountry": "UZ" },
     "sameAs": ["https://t.me/akramov_b"]
@@ -165,6 +166,7 @@
     font-family:var(--font-mono);font-weight:600;font-size:.95rem;
     box-shadow:0 6px 18px -6px rgba(59,130,246,.6);
   }
+  .brand-mark img{width:100%;height:100%;object-fit:contain;border-radius:inherit}
   .brand-name{font-size:1.02rem;letter-spacing:-.01em;white-space:nowrap}
   .nav-right{display:flex;align-items:center;gap:14px}
   .lang{
@@ -200,22 +202,10 @@
   body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   </style>
   
-<div class="hero-avatar">
-  <div class="avatar-ring">
-    <div class="avatar-inner">
-      <img
-        src="./IMG_20260917_113443_783.png"
-        alt="Boburbek Akramov"
-        class="avatar-image"
-      >
-    </div>
-  </div>
-</div>
-
   <style>
   /* ---------- 7. Hero ---------- */
   .hero{
-    min-height:100svh;display:flex;align-items:center;
+    min-height:100vh;min-height:100svh;display:flex;align-items:center;
     padding:calc(var(--nav-h) + 46px) 0 70px;position:relative;overflow:hidden;
   }
   .hero::before{
@@ -258,7 +248,7 @@
   .profile-card::after{
     content:'';position:absolute;inset:-30px;border:1px solid rgba(59,130,246,.1);border-radius:44px;
   }
-  .profile-photo{width:72%;aspect-ratio:1;object-fit:cover;border-radius:22px}
+  .profile-photo{width:72%;aspect-ratio:1;object-fit:contain;border-radius:22px;background:rgba(8,13,24,.55)}
   .profile-mono{font-size:clamp(4rem,9vw,5.6rem);font-weight:800;letter-spacing:-.02em;line-height:1}
   .profile-cap{
     margin-top:16px;font-family:var(--font-mono);font-size:.76rem;
@@ -570,11 +560,11 @@
 <header class="site-header" id="navbar">
   <div class="container nav-inner">
     <a class="brand" href="#home">
-      <span class="brand-mark" aria-hidden="true">BA</span>
+      <span class="brand-mark" aria-hidden="true"><img src="./logo.png" alt="" width="38" height="38"></span>
       <span class="brand-name">Boburbek Akramov</span>
     </a>
 
-    <nav class="nav-menu" id="navMenu" data-i18n-aria="a11y.nav">
+    <nav class="nav-menu" id="navMenu" aria-label="Asosiy navigatsiya" data-i18n-aria="a11y.nav">
       <a class="nav-link" href="#home" data-i18n="nav.home">Bosh sahifa</a>
       <a class="nav-link" href="#about" data-i18n="nav.about">Men haqimda</a>
       <a class="nav-link" href="#skills" data-i18n="nav.skills">Ko‘nikmalar</a>
@@ -586,12 +576,12 @@
     </nav>
 
     <div class="nav-right">
-      <div class="lang" role="group" data-i18n-aria="a11y.lang">
+      <div class="lang" role="group" aria-label="Sayt tilini tanlash" data-i18n-aria="a11y.lang">
         <button class="lang-btn active" type="button" data-lang="uz" aria-pressed="true">UZ</button>
         <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
         <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navMenu" data-i18n-aria="a11y.menu">
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Menyuni ochish yoki yopish" data-i18n-aria="a11y.menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -600,7 +590,7 @@
 
 <main id="main">
 
-  <!-- =================  ================= -->
+  <!-- ================= HERO / BOSH SAHIFA ================= -->
   <section class="hero" id="home">
     <div class="container hero-grid">
       <div class="hero-copy">
@@ -624,23 +614,15 @@
 
       <div class="hero-visual" data-reveal>
         <div class="profile-card">
-          <!-- PROFIL RASMI: monogramma o‘rniga rasmdan foydalanish uchun quyidagi izohni oching
-               (rasmni assets/profile.jpg qilib joylang):
-          <img class="profile-photo" src="assets/profile.jpg" alt="Boburbek Akramov" width="360" height="360">
-          -->
-         <div class="hero-avatar">
-  <div class="avatar-ring">
-    <div class="avatar-inner">
-      <img
-        src="./IMG_20260917_113443_783.png"
-        alt="Boburbek Akramov"
-        class="avatar-image"
-      >
-    </div>
-  </div>
-</div>
+          <!-- PROFIL LOGOTIPI: index.html bilan bir papkada joylashgan logo.png fayli -->
+          <span class="float-badge" aria-hidden="true">AI · CV</span>
+          <img class="profile-photo" src="./logo.png" alt="Boburbek Akramov" width="360" height="360">
 
-    <a class="scroll-hint" href="#about" data-i18n-aria="a11y.scroll" aria-label="Keyingi bo‘limga o‘tish">
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#about" aria-label="Keyingi bo‘limga o‘tish" data-i18n-aria="a11y.scroll">
       <svg viewBox="0 0 24 38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
         <rect x="1" y="1" width="22" height="36" rx="11"/>
         <line class="wheel" x1="12" y1="9" x2="12" y2="15"/>
@@ -1085,7 +1067,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#home">
-          <span class="brand-mark" aria-hidden="true">BA</span>
+          <span class="brand-mark" aria-hidden="true"><img src="./logo.png" alt="" width="38" height="38"></span>
           <span class="brand-name">Boburbek Akramov</span>
         </a>
         <p data-i18n="footer.tagline">AI, kompyuter ko‘ruvi va intellektual muhandislik yo‘nalishidagi shaxsiy portfolio.</p>
