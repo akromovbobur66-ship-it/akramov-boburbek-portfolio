@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boburbek Akramov — AI va intellektual muhandislik | Portfolio</title>
+  <meta name="description" content="Portfolio of Boburbek Akramov — Computer Vision, Machine Learning, Python development and intelligent engineering systems. Andijan, Uzbekistan.">
+  <meta name="author" content="Boburbek Akramov">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080D18">
+
+  <!-- Open Graph. Sayt internetga joylashtirilgach, og:image va og:url ga to'liq (absolute) havolalarni qo'shing:
+       masalan: <meta property="og:url" content="https://USERNAME.github.io/REPO/"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boburbek Akramov — AI &amp; Intelligent Engineering">
+  <meta property="og:description" content="Computer Vision, Machine Learning, Python development and intelligent engineering systems. Andijan, Uzbekistan.">
+  <meta property="og:locale" content="uz_UZ">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2360A5FA'/%3E%3Cstop offset='1' stop-color='%231D4ED8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='700' fill='%23F8FAFC' text-anchor='middle'%3EBA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Boburbek Akramov",
+    "alternateName": "Akramov Boburbek Hayotbek o‘g‘li",
+    "jobTitle": "AI & Computer Vision Engineer",
+    "email": "mailto:akromovbobur66@gmail.com",
+    "telephone": "+998934118955",
+    "address": { "@type": "PostalAddress", "addressLocality": "Andijan", "addressCountry": "UZ" },
+    "sameAs": ["https://t.me/akramov_b"]
+  }
+  </script>
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
+  /* ============================================================
+     BOBURBEK AKRAMOV — PORTFOLIO
+     Bitta fayl: HTML + CSS + JS. Build talab qilinmaydi.
+     ============================================================ */
+
+  /* ---------- 1. O'zgaruvchilar va reset ---------- */
+  :root{
+    --bg:#080D18;
+    --bg2:#101827;
+    --accent:#3B82F6;
+    --accent2:#60A5FA;
+    --accent-deep:#1D4ED8;
+    --text:#F8FAFC;
+    --muted:#94A3B8;
+    --muted2:#CBD5E1;
+    --border:rgba(148,163,184,.14);
+    --border-accent:rgba(59,130,246,.45);
+    --glass:rgba(16,24,39,.55);
+    --radius:18px;
+    --nav-h:72px;
+    --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+    --font-mono:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;
+    --shadow-glow:0 18px 50px -22px rgba(59,130,246,.45);
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 18px)}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:var(--font-body);font-size:16px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  img,svg{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+  ul,ol{list-style:none}
+  ::selection{background:rgba(59,130,246,.4);color:#fff}
+  :focus-visible{outline:2px solid var(--accent2);outline-offset:3px;border-radius:4px}
+  ::-webkit-scrollbar{width:10px}
+  ::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:rgba(148,163,184,.22);border-radius:8px}
+  ::-webkit-scrollbar-thumb:hover{background:rgba(148,163,184,.4)}
+
+  /* ---------- 2. Fon effektlari ---------- */
+  .bg-fx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+  .orb{position:absolute;border-radius:50%;filter:blur(110px)}
+  .orb-a{width:560px;height:560px;top:-180px;left:-160px;background:rgba(29,78,216,.28);animation:drift 24s ease-in-out infinite alternate}
+  .orb-b{width:480px;height:480px;top:26%;right:-190px;background:rgba(59,130,246,.16);animation:drift 30s ease-in-out infinite alternate-reverse}
+  .orb-c{width:430px;height:430px;bottom:-180px;left:28%;background:rgba(96,165,250,.1);animation:drift 27s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translate(60px,42px)}}
+
+  /* ---------- 3. Utility ---------- */
+  .container{width:min(1140px,92%);margin-inline:auto}
+  .section{padding:110px 0;position:relative}
+  .section-alt{background:linear-gradient(180deg,transparent,rgba(16,24,39,.5) 16%,rgba(16,24,39,.5) 84%,transparent)}
+  .mono{font-family:var(--font-mono)}
+  .grad-text{
+    background:linear-gradient(120deg,var(--accent2) 5%,var(--accent) 45%,var(--accent-deep));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .section-head{max-width:700px;margin-bottom:56px}
+  .eyebrow{
+    display:flex;align-items:center;gap:14px;
+    font-family:var(--font-mono);font-size:.78rem;font-weight:600;
+    letter-spacing:.28em;text-transform:uppercase;color:var(--accent2);
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:'';width:34px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
+  .section-head h2{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:800;letter-spacing:-.02em;line-height:1.2}
+  .section-sub{color:var(--muted);margin-top:12px;font-size:1.02rem}
+
+  /* ---------- 4. Tugmalar ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:13px 26px;border-radius:12px;
+    font-weight:600;font-size:.95rem;letter-spacing:.01em;
+    transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease,color .25s ease;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--accent2),var(--accent-deep));color:#fff;
+    box-shadow:0 10px 30px -12px rgba(59,130,246,.55);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 42px -12px rgba(59,130,246,.72)}
+  .btn-ghost{border:1px solid var(--border);background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .btn-ghost:hover{border-color:var(--border-accent);color:var(--accent2);transform:translateY(-2px)}
+  .btn-mini{padding:9px 18px;font-size:.85rem;border-radius:10px}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;
+    border:1px solid var(--border);color:var(--muted);
+    font-family:var(--font-mono);font-size:.76rem;
+    transition:color .2s,border-color .2s,transform .2s;
+  }
+  .icon-btn:hover{color:var(--accent2);border-color:var(--border-accent);transform:translateY(-1px)}
+  .icon-btn svg{width:15px;height:15px}
+
+  /* ---------- 5. Skip link ---------- */
+  .skip-link{
+    position:fixed;top:-70px;left:16px;z-index:200;
+    background:var(--accent);color:#fff;padding:10px 18px;border-radius:10px;
+    font-weight:600;transition:top .25s ease;
+  }
+  .skip-link:focus{top:14px}
+
+  /* ---------- 6. Header / navigatsiya ---------- */
+  .site-header{
+    position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);
+    border-bottom:1px solid transparent;
+    transition:background .3s ease,border-color .3s ease,backdrop-filter .3s ease;
+  }
+  .site-header.scrolled{
+    background:rgba(8,13,24,.82);
+    backdrop-filter:blur(14px) saturate(150%);-webkit-backdrop-filter:blur(14px) saturate(150%);
+    border-bottom-color:var(--border);
+  }
+  .nav-inner{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:18px}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:700}
+  .brand-mark{
+    display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--accent2),var(--accent-deep));color:#fff;
+    font-family:var(--font-mono);font-weight:600;font-size:.95rem;
+    box-shadow:0 6px 18px -6px rgba(59,130,246,.6);
+  }
+  .brand-name{font-size:1.02rem;letter-spacing:-.01em;white-space:nowrap}
+  .nav-right{display:flex;align-items:center;gap:14px}
+  .lang{
+    display:flex;gap:2px;padding:3px;border-radius:999px;
+    border:1px solid var(--border);background:rgba(16,24,39,.6);
+  }
+  .lang-btn{
+    font-family:var(--font-mono);font-size:.75rem;font-weight:600;letter-spacing:.08em;
+    padding:6px 11px;border-radius:999px;color:var(--muted);
+    transition:background .2s,color .2s;
+  }
+  .lang-btn:hover{color:var(--text)}
+  .lang-btn.active{
+    background:linear-gradient(135deg,rgba(59,130,246,.28),rgba(29,78,216,.22));
+    color:#DBEAFE;box-shadow:inset 0 0 0 1px rgba(59,130,246,.35);
+  }
+  .nav-menu{display:flex;align-items:center;gap:2px}
+  .nav-link{
+    position:relative;padding:9px 13px;border-radius:10px;
+    font-size:.9rem;font-weight:500;color:var(--muted);white-space:nowrap;
+    transition:color .2s,background .2s;
+  }
+  .nav-link:hover{color:var(--text);background:rgba(148,163,184,.07)}
+  .nav-link.active{color:var(--accent2)}
+  .nav-link.active::after{
+    content:'';position:absolute;left:13px;right:13px;bottom:3px;height:2px;border-radius:2px;
+    background:linear-gradient(90deg,var(--accent2),transparent);
+  }
+  .burger{display:none;flex-direction:column;gap:5px;padding:10px;border-radius:10px;border:1px solid var(--border)}
+  .burger span{display:block;width:20px;height:2px;background:var(--text);border-radius:2px;transition:transform .3s,opacity .3s}
+  body.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  body.menu-open .burger span:nth-child(2){opacity:0}
+  body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  </style>
+  <style>
+  /* ---------- 7. Hero ---------- */
+  .hero{
+    min-height:100svh;display:flex;align-items:center;
+    padding:calc(var(--nav-h) + 46px) 0 70px;position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:'';position:absolute;inset:0;
+    background-image:linear-gradient(rgba(148,163,184,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.05) 1px,transparent 1px);
+    background-size:56px 56px;
+    -webkit-mask-image:radial-gradient(ellipse 85% 70% at 50% 22%,#000 25%,transparent 75%);
+    mask-image:radial-gradient(ellipse 85% 70% at 50% 22%,#000 25%,transparent 75%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+  .loc-chip{
+    display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;
+    border:1px solid var(--border);background:var(--glass);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    font-size:.85rem;color:var(--muted2);margin-bottom:26px;
+  }
+  .loc-chip svg{width:15px;height:15px;color:var(--accent2);flex:none}
+  .hero-name{font-size:clamp(2.5rem,6.4vw,4.1rem);font-weight:800;letter-spacing:-.03em;line-height:1.06}
+  .hero-role{
+    margin-top:18px;font-family:var(--font-mono);font-weight:600;
+    font-size:clamp(.8rem,1.6vw,1rem);letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent2);
+  }
+  .hero-tagline{margin-top:12px;font-family:var(--font-mono);font-size:.88rem;color:var(--muted);letter-spacing:.03em}
+  .hero-lead{margin-top:20px;max-width:560px;color:var(--muted2);font-size:1.06rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .hero-visual{display:flex;justify-content:center}
+  .profile-card{
+    position:relative;width:min(360px,100%);aspect-ratio:.92;border-radius:26px;
+    background:linear-gradient(160deg,rgba(16,24,39,.92),rgba(8,13,24,.6));
+    border:1px solid var(--border);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    box-shadow:0 30px 80px -40px rgba(2,6,23,.9),inset 0 1px 0 rgba(148,163,184,.08);
+  }
+  .profile-card::before{
+    content:'';position:absolute;inset:-16px;border:1px dashed rgba(96,165,250,.3);border-radius:34px;
+    animation:spin 32s linear infinite;
+  }
+  .profile-card::after{
+    content:'';position:absolute;inset:-30px;border:1px solid rgba(59,130,246,.1);border-radius:44px;
+  }
+  .profile-photo{width:72%;aspect-ratio:1;object-fit:cover;border-radius:22px}
+  .profile-mono{font-size:clamp(4rem,9vw,5.6rem);font-weight:800;letter-spacing:-.02em;line-height:1}
+  .profile-cap{
+    margin-top:16px;font-family:var(--font-mono);font-size:.76rem;
+    letter-spacing:.28em;text-transform:uppercase;color:var(--muted);
+  }
+  .float-badge{
+    position:absolute;top:22px;right:22px;padding:7px 13px;border-radius:999px;
+    background:rgba(8,13,24,.85);border:1px solid var(--border);
+    font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;color:var(--accent2);
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  .scroll-hint{
+    position:absolute;bottom:24px;left:50%;transform:translateX(-50%);
+    color:var(--muted);opacity:.7;transition:opacity .2s,color .2s;
+  }
+  .scroll-hint:hover{opacity:1;color:var(--accent2)}
+  .scroll-hint svg{width:22px;height:34px}
+  .scroll-hint .wheel{animation:wheel 1.9s ease-in-out infinite}
+  @keyframes wheel{0%{transform:translateY(0);opacity:1}70%{transform:translateY(9px);opacity:0}100%{transform:translateY(0);opacity:0}}
+
+  /* ---------- 8. About ---------- */
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:start}
+  .about-lead{font-size:1.13rem;line-height:1.85;color:var(--muted2)}
+  .about-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{
+    font-family:var(--font-mono);font-size:.76rem;letter-spacing:.02em;
+    padding:7px 14px;border-radius:999px;color:#BFDBFE;
+    background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.22);
+  }
+  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .info-card{
+    padding:18px;border-radius:14px;background:var(--glass);border:1px solid var(--border);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    transition:border-color .25s,transform .25s;
+  }
+  .info-card:hover{border-color:var(--border-accent);transform:translateY(-3px)}
+  .info-card.span2{grid-column:span 2}
+  .info-label{
+    font-family:var(--font-mono);font-size:.66rem;font-weight:600;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;
+  }
+  .info-value{font-size:.92rem;font-weight:600;line-height:1.5}
+
+  /* ---------- 9. Skills ---------- */
+  .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .skill-card{
+    padding:26px 22px;border-radius:var(--radius);
+    background:linear-gradient(170deg,rgba(16,24,39,.9),rgba(16,24,39,.45));
+    border:1px solid var(--border);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .skill-card:hover{transform:translateY(-6px);border-color:var(--border-accent);box-shadow:var(--shadow-glow)}
+  .skill-icon{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);
+    color:var(--accent2);margin-bottom:18px;
+  }
+  .skill-icon svg{width:22px;height:22px}
+  .skill-card h3{font-size:1.05rem;font-weight:700;margin-bottom:6px}
+  .skill-desc{font-size:.85rem;color:var(--muted);margin-bottom:16px}
+  .skill-items{display:flex;flex-wrap:wrap;gap:8px}
+  .skill-items .chip{font-size:.73rem;padding:6px 12px}
+
+  /* ---------- 10. Loyihalar ---------- */
+  .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .project-card{
+    display:flex;flex-direction:column;padding:28px;border-radius:var(--radius);
+    background:linear-gradient(170deg,rgba(16,24,39,.9),rgba(16,24,39,.42));
+    border:1px solid var(--border);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .project-card:hover{transform:translateY(-6px);border-color:var(--border-accent);box-shadow:var(--shadow-glow)}
+  .project-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+  .project-num{font-family:var(--font-mono);font-size:.8rem;font-weight:600;color:var(--accent2);letter-spacing:.12em}
+  .status{
+    display:inline-flex;align-items:center;gap:7px;
+    font-family:var(--font-mono);font-size:.66rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;
+    padding:6px 12px;border-radius:999px;border:1px solid;white-space:nowrap;
+  }
+  .status .s-dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+  .status.dev{color:#FBBF24;border-color:rgba(251,191,36,.35);background:rgba(251,191,36,.07)}
+  .status.active{color:#4ADE80;border-color:rgba(74,222,128,.32);background:rgba(74,222,128,.06)}
+  .status.concept{color:#A78BFA;border-color:rgba(167,139,250,.32);background:rgba(167,139,250,.07)}
+  .project-card h3{font-size:1.28rem;font-weight:700;letter-spacing:-.01em;margin-bottom:12px}
+  .project-desc{color:var(--muted);font-size:.94rem;flex-grow:1}
+  .project-tags{
+    display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding-top:18px;
+    border-top:1px solid var(--border);
+  }
+  .project-tags .chip{font-size:.7rem;padding:5px 12px}
+
+  /* ---------- 11. Ta'lim (timeline) ---------- */
+  .edu-wrap{max-width:860px}
+  .timeline{position:relative;padding-left:40px}
+  .timeline::before{
+    content:'';position:absolute;left:10px;top:10px;bottom:10px;width:2px;border-radius:2px;
+    background:linear-gradient(180deg,var(--accent) 0%,rgba(59,130,246,.06) 100%);
+  }
+  .tl-item{
+    position:relative;padding:26px 28px;border-radius:var(--radius);
+    background:linear-gradient(170deg,rgba(16,24,39,.9),rgba(16,24,39,.45));
+    border:1px solid var(--border);
+  }
+  .tl-item::before{
+    content:'';position:absolute;left:-36px;top:36px;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);
+    box-shadow:0 0 0 5px rgba(59,130,246,.15),0 0 18px rgba(59,130,246,.6);
+  }
+  .tl-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+  .tl-badge{
+    font-family:var(--font-mono);font-size:.72rem;font-weight:600;letter-spacing:.12em;
+    padding:6px 13px;border-radius:999px;
+    background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);color:var(--accent2);
+  }
+  .tl-now{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--font-mono);font-size:.7rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:#4ADE80;
+  }
+  .tl-now .s-dot{
+    width:7px;height:7px;border-radius:50%;background:#4ADE80;
+    box-shadow:0 0 0 4px rgba(74,222,128,.15);animation:pulse 2.2s infinite;
+  }
+  .tl-item h3{font-size:1.22rem;font-weight:700;letter-spacing:-.01em;margin-bottom:16px}
+  .edu-rows{display:grid;gap:10px}
+  .edu-row{
+    display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:center;
+    padding:10px 14px;border-radius:10px;
+    background:rgba(8,13,24,.45);border:1px solid rgba(148,163,184,.09);
+  }
+  .edu-row dt{
+    font-family:var(--font-mono);font-size:.66rem;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  }
+  .edu-row dd{color:var(--muted2);font-weight:500;font-size:.93rem}
+
+  /* ---------- 12. Tajriba ---------- */
+  .exp-wrap{max-width:860px}
+  .exp-card{
+    display:flex;gap:20px;align-items:flex-start;padding:30px;border-radius:var(--radius);
+    border:1px dashed rgba(148,163,184,.3);background:rgba(16,24,39,.35);
+  }
+  .exp-icon{
+    width:50px;height:50px;flex:none;border-radius:14px;display:grid;place-items:center;
+    background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.22);color:var(--accent2);
+  }
+  .exp-icon svg{width:24px;height:24px}
+  .exp-card h3{font-size:1.08rem;font-weight:700;margin-bottom:6px}
+  .exp-card p{color:var(--muted);font-size:.95rem}
+
+  /* ---------- 13. Sertifikatlar ---------- */
+  .certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .cert-card{
+    display:flex;flex-direction:column;padding:24px;border-radius:var(--radius);
+    background:linear-gradient(170deg,rgba(16,24,39,.9),rgba(16,24,39,.42));
+    border:1px solid var(--border);
+    transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .cert-card:hover{transform:translateY(-5px);border-color:var(--border-accent);box-shadow:var(--shadow-glow)}
+  .cert-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
+  .cert-icon{
+    width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;
+    background:rgba(59,130,246,.1);border:1px solid rgba(59,130,246,.22);color:var(--accent2);
+  }
+  .cert-icon svg{width:20px;height:20px}
+  .cert-date{
+    font-family:var(--font-mono);font-size:.72rem;color:var(--muted);
+    padding:5px 12px;border-radius:999px;border:1px solid var(--border);background:rgba(8,13,24,.4);
+  }
+  .cert-name{font-size:.99rem;font-weight:700;line-height:1.45;margin-bottom:10px}
+  .cert-org{font-size:.83rem;color:var(--muted2);margin-bottom:6px}
+  .cert-meta{
+    font-family:var(--font-mono);font-size:.7rem;color:var(--muted);
+    line-height:1.7;margin-bottom:18px;flex-grow:1;
+  }
+  .cert-card .btn-mini{align-self:flex-start}
+  .fmt{
+    font-family:var(--font-mono);font-size:.62rem;font-weight:600;letter-spacing:.1em;
+    padding:2px 7px;border-radius:6px;background:rgba(59,130,246,.16);color:#BFDBFE;
+  }
+
+  /* ---------- 14. Kontakt ---------- */
+  .contact-head-center{margin-inline:auto;text-align:center}
+  .contact-head-center .eyebrow{justify-content:center}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+  .contact-card{
+    display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--radius);
+    background:linear-gradient(170deg,rgba(16,24,39,.9),rgba(16,24,39,.42));
+    border:1px solid var(--border);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    transition:transform .3s,border-color .3s,box-shadow .3s;
+  }
+  .contact-card:hover{transform:translateY(-5px);border-color:var(--border-accent);box-shadow:var(--shadow-glow)}
+  .contact-card h3{font-size:1rem;font-weight:700;margin-top:16px}
+  .c-value{
+    font-family:var(--font-mono);font-size:.85rem;color:var(--muted2);
+    margin:6px 0 22px;overflow-wrap:anywhere;
+  }
+  .c-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+  .contact-note{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    color:var(--muted);font-size:.92rem;margin-top:26px;text-align:center;
+  }
+  .contact-loc{
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    color:var(--muted2);font-size:.9rem;margin-top:10px;
+  }
+  .contact-loc svg{width:15px;height:15px;color:var(--accent2)}
+
+  /* ---------- 15. Footer ---------- */
+  .site-footer{
+    border-top:1px solid var(--border);margin-top:40px;padding:52px 0 30px;
+    background:linear-gradient(180deg,rgba(16,24,39,.35),rgba(8,13,24,.9));
+  }
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:36px}
+  .footer-brand p{color:var(--muted);font-size:.9rem;margin-top:14px;max-width:320px}
+  .footer-title{
+    font-family:var(--font-mono);font-size:.7rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;
+  }
+  .footer-links{display:grid;gap:9px}
+  .footer-links a{color:var(--muted);font-size:.9rem;transition:color .2s}
+  .footer-links a:hover{color:var(--accent2)}
+  .socials{display:flex;gap:10px}
+  .soc{
+    width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    border:1px solid var(--border);color:var(--muted);
+    transition:color .2s,border-color .2s,transform .2s;
+  }
+  .soc:hover{color:var(--accent2);border-color:var(--border-accent);transform:translateY(-3px)}
+  .soc svg{width:18px;height:18px}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;
+    padding-top:22px;border-top:1px solid rgba(148,163,184,.09);
+    color:var(--muted);font-size:.84rem;
+  }
+  .footer-built{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.04em}
+
+  /* ---------- 16. Scroll reveal ---------- */
+  /* Animatsiya faqat JS yoqilganda (html.js) qo'llaniladi — JS o'chiq bo'lsa ham barcha matn ko'rinadi */
+  .js [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+  .js [data-reveal].revealed{opacity:1;transform:none}
+  @media print{.js [data-reveal]{opacity:1 !important;transform:none !important}}
+
+  /* ---------- 17. Responsive ---------- */
+  @media (max-width:1020px){
+    .skills-grid{grid-template-columns:repeat(2,1fr)}
+    .certs-grid{grid-template-columns:repeat(2,1fr)}
+    .nav-link{padding:9px 9px;font-size:.86rem}
+  }
+  @media (max-width:900px){
+    .section{padding:82px 0}
+    .hero{padding-top:calc(var(--nav-h) + 34px)}
+    .hero-grid{grid-template-columns:1fr;gap:46px}
+    .hero-lead{max-width:100%}
+    .profile-card{width:min(300px,100%)}
+    .about-grid{grid-template-columns:1fr;gap:30px}
+    .projects-grid{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+    .burger{display:flex}
+    .nav-menu{
+      position:absolute;top:var(--nav-h);left:0;right:0;
+      flex-direction:column;align-items:stretch;gap:2px;padding:14px 4vw 20px;
+      background:rgba(8,13,24,.97);
+      backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+      border-bottom:1px solid var(--border);
+      opacity:0;visibility:hidden;transform:translateY(-8px);
+      transition:opacity .25s,transform .25s,visibility .25s;
+    }
+    body.menu-open .nav-menu{opacity:1;visibility:visible;transform:none}
+    .nav-link{padding:13px 12px;font-size:1rem}
+  }
+  @media (max-width:600px){
+    .skills-grid{grid-template-columns:1fr}
+    .certs-grid{grid-template-columns:1fr}
+    .edu-row{grid-template-columns:1fr;gap:4px}
+    .hero-actions .btn{width:100%}
+    .footer-bottom{justify-content:center;text-align:center}
+    .brand-name{display:none}
+    .scroll-hint{display:none}
+    .info-grid{gap:10px}
+    .info-card{padding:15px}
+  }
+
+  /* ---------- 18. Harakatni kamaytirish ---------- */
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+    .js [data-reveal]{opacity:1;transform:none}
+  }
+  </style>
+</head>
+<body>
+
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Asosiy kontentga o‘tish</a>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+</div>
+
+<!-- ================= HEADER / NAVIGATSIYA ================= -->
+<header class="site-header" id="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">BA</span>
+      <span class="brand-name">Boburbek Akramov</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu" data-i18n-aria="a11y.nav">
+      <a class="nav-link" href="#home" data-i18n="nav.home">Bosh sahifa</a>
+      <a class="nav-link" href="#about" data-i18n="nav.about">Men haqimda</a>
+      <a class="nav-link" href="#skills" data-i18n="nav.skills">Ko‘nikmalar</a>
+      <a class="nav-link" href="#projects" data-i18n="nav.projects">Loyihalar</a>
+      <a class="nav-link" href="#education" data-i18n="nav.education">Ta’lim</a>
+      <a class="nav-link" href="#experience" data-i18n="nav.experience">Tajriba</a>
+      <a class="nav-link" href="#certificates" data-i18n="nav.certificates">Sertifikatlar</a>
+      <a class="nav-link" href="#contact" data-i18n="nav.contact">Bog‘lanish</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang" role="group" data-i18n-aria="a11y.lang">
+        <button class="lang-btn active" type="button" data-lang="uz" aria-pressed="true">UZ</button>
+        <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navMenu" data-i18n-aria="a11y.menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="loc-chip" data-reveal>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="hero.location">Andijon, O‘zbekiston</span>
+        </span>
+        <h1 class="hero-name" data-reveal>BOBURBEK <span class="grad-text">AKRAMOV</span></h1>
+        <p class="hero-role" data-reveal data-i18n="hero.role">Sun’iy intellekt va intellektual muhandislik</p>
+        <p class="hero-tagline" data-reveal data-i18n="hero.tagline">Kompyuter ko‘ruvi | Python dasturchi | Intellektual tizimlar</p>
+        <p class="hero-lead" data-reveal data-i18n="hero.lead">Real muammolarga amaliy yechimlar: kompyuter ko‘ruvi, machine learning va avtomatlashtirish tizimlari.</p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-primary" href="#projects" data-i18n="hero.btnProjects">Loyihalarni ko‘rish</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="hero.btnContact">Bog‘lanish</a>
+          <!-- CV PDF tayyor bo‘lganda: faylni "assets/" papkasiga joylang (masalan assets/Boburbek-Akramov-CV.pdf)
+               va quyidagi qatorni izohdan chiqaring + I18N lug‘atiga "hero.btnCV" kalitini qo‘shing:
+          <a class="btn btn-ghost" href="assets/Boburbek-Akramov-CV.pdf" download data-i18n="hero.btnCV">Rezyumeni yuklab olish</a>
+          -->
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="profile-card">
+          <!-- PROFIL RASMI: monogramma o‘rniga rasmdan foydalanish uchun quyidagi izohni oching
+               (rasmni assets/profile.jpg qilib joylang):
+          <img class="profile-photo" src="assets/profile.jpg" alt="Boburbek Akramov" width="360" height="360">
+          -->
+          <div class="profile-mono grad-text" aria-hidden="true">BA</div>
+          <p class="profile-cap">Computer Vision · Python · AI</p>
+          <span class="float-badge" aria-hidden="true">AI / CV / ML</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-hint" href="#about" data-i18n-aria="a11y.scroll" aria-label="Keyingi bo‘limga o‘tish">
+      <svg viewBox="0 0 24 38" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="22" height="36" rx="11"/>
+        <line class="wheel" x1="12" y1="9" x2="12" y2="15"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- ================= MEN HAQIMDA ================= -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="about.eyebrow">01 · Men haqimda</p>
+        <h2 data-i18n="about.title">Men haqimda</h2>
+        <p class="section-sub" data-i18n="about.sub">Intellektual tizimlar yo‘nalishidagi yosh muhandis-dasturchi.</p>
+      </div>
+      <div class="about-grid">
+        <div data-reveal>
+          <p class="about-lead" data-i18n="about.lead">Men Computer Vision, sun’iy intellekt va intellektual muhandislik tizimlari yo‘nalishida bilim va amaliy tajribamni rivojlantirayotgan yosh muhandis-dasturchiman. Python, OpenCV, YOLO va avtomatlashtirish texnologiyalari yordamida real muammolarga amaliy yechimlar ishlab chiqishga qiziqaman.</p>
+          <div class="about-chips" aria-hidden="true">
+            <span class="chip">Computer Vision</span>
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Automation Systems</span>
+            <span class="chip">Industrial Digitalization</span>
+          </div>
+        </div>
+        <div class="info-grid" data-reveal>
+          <div class="info-card span2">
+            <p class="info-label" data-i18n="about.infoName">To‘liq ism</p>
+            <p class="info-value">Akramov Boburbek Hayotbek o‘g‘li</p>
+          </div>
+          <div class="info-card">
+            <p class="info-label" data-i18n="about.infoLoc">Joylashuv</p>
+            <p class="info-value" data-i18n="about.infoLocValue">Andijon, O‘zbekiston</p>
+          </div>
+          <div class="info-card">
+            <p class="info-label" data-i18n="about.infoEdu">Ta’lim</p>
+            <p class="info-value" data-i18n="about.infoEduValue">ADTI — 4-kurs</p>
+          </div>
+          <div class="info-card span2">
+            <p class="info-label" data-i18n="about.infoFocus">Yo‘nalish</p>
+            <p class="info-value" data-i18n="about.infoFocusValue">Intellektual muhandislik tizimlari</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KO'NIKMALAR ================= -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="skills.eyebrow">02 · Ko‘nikmalar</p>
+        <h2 data-i18n="skills.title">Texnik ko‘nikmalar</h2>
+        <p class="section-sub" data-i18n="skills.sub">Amaliy loyihalarda foydalanadigan asosiy texnologiyalar va vositalar.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </span>
+          <h3 data-i18n="skills.cat1">Dasturlash</h3>
+          <p class="skill-desc" data-i18n="skills.cat1Sub">Tillar va veb texnologiyalar</p>
+          <div class="skill-items">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3 data-i18n="skills.cat2">AI va kompyuter ko‘ruvi</h3>
+          <p class="skill-desc" data-i18n="skills.cat2Sub">Computer Vision va machine learning</p>
+          <div class="skill-items">
+            <span class="chip">OpenCV</span>
+            <span class="chip">YOLO</span>
+            <span class="chip">Computer Vision</span>
+            <span class="chip">Machine Learning</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </span>
+          <h3 data-i18n="skills.cat3">Backend va ma’lumotlar bazasi</h3>
+          <p class="skill-desc" data-i18n="skills.cat3Sub">API xizmatlari, DB va Telegram botlar</p>
+          <div class="skill-items">
+            <span class="chip">FastAPI</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Telegram Bot API</span>
+          </div>
+        </article>
+
+        <article class="skill-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </span>
+          <h3 data-i18n="skills.cat4">Muhandislik vositalari</h3>
+          <p class="skill-desc" data-i18n="skills.cat4Sub">Modellashtirish va loyihalash</p>
+          <div class="skill-items">
+            <span class="chip">MATLAB</span>
+            <span class="chip">Simulink</span>
+            <span class="chip">AutoCAD</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOYIHALAR ================= -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="projects.eyebrow">03 · Loyihalar</p>
+        <h2 data-i18n="projects.title">Loyihalar</h2>
+        <p class="section-sub" data-i18n="projects.sub">AI, kompyuter ko‘ruvi va avtomatlashtirish sohasidagi amaliy ishlarim.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <span class="status dev"><span class="s-dot" aria-hidden="true"></span><span data-i18n="projects.statusDev">Ishlab chiqilmoqda</span></span>
+          </div>
+          <h3>WHEEL INSPECT AI</h3>
+          <p class="project-desc" data-i18n="projects.p1">Avtomobil g‘ildirak disklarining sifatini Computer Vision texnologiyalari asosida intellektual nazorat qilish tizimi. Loyiha faol ishlab chiqilmoqda: dastlabki bosqichda tajriba maqsadida ochiq “steel defect” (po‘lat nuqsonlari) dataseti asosida dastlabki model o‘qitilgan; keyingi bosqichlarda g‘ildirak disklarining o‘z ma’lumotlar bazasi shakllantiriladi.</p>
+          <div class="project-tags">
+            <span class="chip">Python</span>
+            <span class="chip">PySide6</span>
+            <span class="chip">OpenCV</span>
+            <span class="chip">YOLO</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">SQLite</span>
+          </div>
+          <!-- GitHub repository havolasi tayyor bo‘lganda quyidagini izohdan chiqaring:
+          <div class="project-links" style="margin-top:16px">
+            <a class="btn btn-mini btn-ghost" href="https://github.com/USERNAME/wheel-inspect-ai" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          -->
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-top">
+            <span class="project-num">02</span>
+            <span class="status active"><span class="s-dot" aria-hidden="true"></span><span data-i18n="projects.statusActive">Faol</span></span>
+          </div>
+          <h3>AI &amp; Intelligent Engineering Portfolio</h3>
+          <p class="project-desc" data-i18n="projects.p2">Sun’iy intellekt, Computer Vision va intellektual muhandislik loyihalarini namoyish qiluvchi shaxsiy portfolio platformasi. HTML, CSS va JavaScript asosida qurilgan bo‘lib, uch tilda (o‘zbek, rus, ingliz) ishlaydi.</p>
+          <div class="project-tags">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+          </div>
+          <!-- GitHub repository havolasi tayyor bo‘lganda quyidagini izohdan chiqaring:
+          <div class="project-links" style="margin-top:16px">
+            <a class="btn btn-mini btn-ghost" href="https://github.com/USERNAME/portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          -->
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-top">
+            <span class="project-num">03</span>
+            <span class="status active"><span class="s-dot" aria-hidden="true"></span><span data-i18n="projects.statusActive">Faol</span></span>
+          </div>
+          <h3>Telegram Bot Development</h3>
+          <p class="project-desc" data-i18n="projects.p3">Telegram platformasi uchun avtomatlashtirish va foydalanuvchi bilan ishlashga mo‘ljallangan botlar: buyruqlar, interaktiv menyular va ma’lumotlarni qayta ishlash funksiyalari.</p>
+          <div class="project-tags">
+            <span class="chip">Python</span>
+            <span class="chip">Telegram Bot API</span>
+          </div>
+          <!-- GitHub repository havolasi tayyor bo‘lganda quyidagini izohdan chiqaring:
+          <div class="project-links" style="margin-top:16px">
+            <a class="btn btn-mini btn-ghost" href="https://github.com/USERNAME/telegram-bots" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          -->
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-top">
+            <span class="project-num">04</span>
+            <span class="status concept"><span class="s-dot" aria-hidden="true"></span><span data-i18n="projects.statusConcept">Konseptsiya</span></span>
+          </div>
+          <h3>DEUTSCH MASTER</h3>
+          <p class="project-desc" data-i18n="projects.p4">Nemis tilini A1 dan B2 darajagacha o‘rganishga mo‘ljallangan raqamli ta’lim platformasi konsepsiyasi: darajali darslar, mashqlar va o‘z-o‘zini tekshirish vositalari.</p>
+          <!-- GitHub repository havolasi tayyor bo‘lganda quyidagini izohdan chiqaring:
+          <div class="project-links" style="margin-top:16px">
+            <a class="btn btn-mini btn-ghost" href="https://github.com/USERNAME/deutsch-master" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+          -->
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TA'LIM ================= -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="education.eyebrow">04 · Ta’lim</p>
+        <h2 data-i18n="education.title">Ta’lim</h2>
+        <p class="section-sub" data-i18n="education.sub">Hozirgi ta’lim muassasam va o‘quv yo‘nalishim.</p>
+      </div>
+      <div class="edu-wrap">
+        <div class="timeline">
+          <div class="tl-item" data-reveal>
+            <div class="tl-head">
+              <span class="tl-badge">ADTI</span>
+              <span class="tl-now"><span class="s-dot" aria-hidden="true"></span><span data-i18n="education.now">Hozirgi vaqt</span></span>
+            </div>
+            <h3 data-i18n="education.uni">Andijon davlat texnika instituti (ADTI)</h3>
+            <dl class="edu-rows">
+              <div class="edu-row">
+                <dt data-i18n="education.facultyLabel">Fakultet</dt>
+                <dd data-i18n="education.faculty">Intellektual boshqaruv va kompyuter tizimlari</dd>
+              </div>
+              <div class="edu-row">
+                <dt data-i18n="education.deptLabel">Kafedra</dt>
+                <dd data-i18n="education.dept">Intellektual boshqaruv va robototexnika</dd>
+              </div>
+              <div class="edu-row">
+                <dt data-i18n="education.courseLabel">Bosqich</dt>
+                <dd data-i18n="education.course">4-kurs</dd>
+              </div>
+              <div class="edu-row">
+                <dt data-i18n="education.dirLabel">Yo‘nalish</dt>
+                <dd data-i18n="education.dir">Intellektual muhandislik tizimlari</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TAJRIBA ================= -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="experience.eyebrow">05 · Tajriba</p>
+        <h2 data-i18n="experience.title">Tajriba</h2>
+        <p class="section-sub" data-i18n="experience.sub">Professional faoliyat va amaliyot bosqichlari.</p>
+      </div>
+      <div class="exp-wrap" data-reveal>
+        <!-- Yangi ish tajribasi qo'shilganda shu kartochka o'rniga timeline elementlarini qo'shing -->
+        <div class="exp-card">
+          <span class="exp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </span>
+          <div>
+            <h3 data-i18n="experience.emptyTitle">Rasmiy ish tajribasi hozircha kiritilmagan</h3>
+            <p data-i18n="experience.emptyDesc">Amaliy muhandislik va dasturlash tajribamni Loyihalar va Sertifikatlar bo‘limlarida ko‘rishingiz mumkin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERTIFIKATLAR ================= -->
+  <!-- Yangi sertifikat qo'shish: "cert-card" blokini nusxalang, PDF faylni assets/certificates/ ga joylang -->
+  <section class="section section-alt" id="certificates">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow" data-i18n="certificates.eyebrow">06 · Sertifikatlar</p>
+        <h2 data-i18n="certificates.title">Sertifikatlar</h2>
+        <p class="section-sub" data-i18n="certificates.sub">Kurslar, treninglar va anjumanlar bo‘yicha rasmiy sertifikatlarim.</p>
+      </div>
+      <div class="certs-grid">
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">09.12.2026</span>
+          </div>
+          <h3 class="cert-name">“Boshlang‘ich elektronikaga kirish”</h3>
+          <p class="cert-org">“Uchqun” platformasi — Yoshlar ishlari agentligi</p>
+          <p class="cert-meta">Kurs va laboratoriya ishlari<br>№ BA09122026-2435</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/uchqun-boshlangich-elektronika.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">PDF</span>
+          </a>
+        </article>
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">04.12.2026</span>
+          </div>
+          <h3 class="cert-name">“Davlat fuqarolik xizmatchilari uchun kiberxavfsizlik asoslari”</h3>
+          <p class="cert-org">O‘zR Prezidenti huzuridagi Boshqaruv samaradorligi agentligi</p>
+          <p class="cert-meta">8 soatlik masofaviy o‘quv kursi<br>№ ОТ30001056825</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/kiberxavfsizlik-asoslari.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">PDF</span>
+          </a>
+        </article>
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">03.12.2026</span>
+          </div>
+          <h3 class="cert-name">“Boshqaruv faoliyatida tizimli tahlil”</h3>
+          <p class="cert-org">O‘zR Prezidenti huzuridagi Boshqaruv samaradorligi agentligi</p>
+          <p class="cert-meta">2 soatlik masofaviy o‘quv kursi<br>№ ОТ30000910392</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/boshqaruv-faoliyatida-tizimli-tahlil.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">PDF</span>
+          </a>
+        </article>
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">28.11.2026</span>
+          </div>
+          <h3 class="cert-name">“Mustaqillikning 35 yilligiga bag‘ishlangan nutqning mazmun-mohiyati”</h3>
+          <p class="cert-org">O‘zR Prezidenti huzuridagi Boshqaruv samaradorligi agentligi</p>
+          <p class="cert-meta">2 soatlik masofaviy o‘quv kursi<br>№ ОТ30000367382</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/mustaqillikning-35-yilligi-nutqi.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">PDF</span>
+          </a>
+        </article>
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">09.11.2026</span>
+          </div>
+          <h3 class="cert-name">“Mehnat sohasida tazyiq va zo‘ravonlik holatlariga yo‘l qo‘yilishining oldini olish”</h3>
+          <p class="cert-org">O‘zR Prezidenti huzuridagi Boshqaruv samaradorligi agentligi</p>
+          <p class="cert-meta">Onlayn trening kursi<br>№ ОТ30000155698</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/mehnat-sohasida-tazyiq-zoravonlik.pdf" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">PDF</span>
+          </a>
+        </article>
+
+        <article class="cert-card" data-reveal>
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>
+            </span>
+            <span class="cert-date">2026</span>
+          </div>
+          <h3 class="cert-name">“Ilmli yoshlar — yangi O‘zbekiston taraqqiyot poydevori” anjumani: “Eng faol ishtirokchi” nominatsiyasi</h3>
+          <p class="cert-org">Andijon davlat texnika instituti</p>
+          <p class="cert-meta">Respublika talabalar ilmiy-amaliy anjumani</p>
+          <a class="btn btn-mini btn-ghost" href="assets/certificates/adti-anjuman-eng-faol-ishtirokchi.jpg" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span data-i18n="certificates.view">Ko‘rish</span>
+            <span class="fmt">JPG</span>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KONTAKT ================= -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head contact-head-center" data-reveal>
+        <p class="eyebrow" data-i18n="contact.eyebrow">07 · Bog‘lanish</p>
+        <h2 data-i18n="contact.title">Bog‘lanish</h2>
+        <p class="section-sub" data-i18n="contact.sub">Loyihalar, hamkorlik yoki savollar bo‘yicha murojaat qilishingiz mumkin.</p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </span>
+          <h3 data-i18n="contact.emailLabel">Email</h3>
+          <p class="c-value">akromovbobur66@gmail.com</p>
+          <div class="c-actions">
+            <a class="btn btn-mini btn-primary" href="mailto:akromovbobur66@gmail.com" data-i18n="contact.emailBtn">Email yozish</a>
+            <button class="icon-btn" id="copyEmail" type="button" data-i18n-aria="contact.copyAria">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyEmailLabel" data-i18n="contact.copy">Nusxa olish</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="contact-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" focusable="false" aria-hidden="true"><path d="M21.9 4.6c.3-1.3-.7-1.9-1.5-1.6L2.7 9.9c-1.2.5-1.2 1.2-.2 1.5l4.6 1.4 10.6-6.7c.5-.3 1-.1.6.2l-8.6 7.8-.3 4.7c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.7-14.2z"/></svg>
+          </span>
+          <h3 data-i18n="contact.tgLabel">Telegram</h3>
+          <p class="c-value">@akramov_b</p>
+          <div class="c-actions">
+            <a class="btn btn-mini btn-primary" href="https://t.me/akramov_b" target="_blank" rel="noopener noreferrer" data-i18n="contact.tgBtn">Telegram’da yozish</a>
+          </div>
+        </article>
+
+        <article class="contact-card" data-reveal>
+          <span class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <h3 data-i18n="contact.phoneLabel">Telefon</h3>
+          <p class="c-value">+998 93 411 89 55</p>
+          <div class="c-actions">
+            <a class="btn btn-mini btn-primary" href="tel:+998934118955" data-i18n="contact.phoneBtn">Qo‘ng‘iroq qilish</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="contact-note" data-i18n="contact.note">Eng tez javob olish uchun Telegram yoki email orqali yozing.</p>
+      <p class="contact-loc">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span data-i18n="contact.location">Andijon, O‘zbekiston</span>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">BA</span>
+          <span class="brand-name">Boburbek Akramov</span>
+        </a>
+        <p data-i18n="footer.tagline">AI, kompyuter ko‘ruvi va intellektual muhandislik yo‘nalishidagi shaxsiy portfolio.</p>
+      </div>
+
+      <div>
+        <p class="footer-title" data-i18n="footer.nav">Bo‘limlar</p>
+        <nav class="footer-links">
+          <a href="#about" data-i18n="nav.about">Men haqimda</a>
+          <a href="#skills" data-i18n="nav.skills">Ko‘nikmalar</a>
+          <a href="#projects" data-i18n="nav.projects">Loyihalar</a>
+          <a href="#education" data-i18n="nav.education">Ta’lim</a>
+          <a href="#certificates" data-i18n="nav.certificates">Sertifikatlar</a>
+          <a href="#contact" data-i18n="nav.contact">Bog‘lanish</a>
+        </nav>
+      </div>
+
+      <div>
+        <p class="footer-title" data-i18n="footer.socials">Aloqa</p>
+        <div class="socials">
+          <a class="soc" href="mailto:akromovbobur66@gmail.com" data-i18n-aria="contact.emailBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a class="soc" href="https://t.me/akramov_b" target="_blank" rel="noopener noreferrer" data-i18n-aria="contact.tgBtn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.9 4.6c.3-1.3-.7-1.9-1.5-1.6L2.7 9.9c-1.2.5-1.2 1.2-.2 1.5l4.6 1.4 10.6-6.7c.5-.3 1-.1.6.2l-8.6 7.8-.3 4.7c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.7-14.2z"/></svg>
+          </a>
+          <a class="soc" href="tel:+998934118955" data-i18n-aria="contact.phoneBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Boburbek Akramov. <span data-i18n="footer.rights">Barcha huquqlar himoyalangan.</span></p>
+      <p class="footer-built" data-i18n="footer.built">HTML · CSS · JavaScript bilan qurilgan</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ============================================================
+     1. TARJIMALAR (I18N)
+     Yangi matn qo'shish: HTML elementga data-i18n="kalit" bering,
+     keyin uchala til lug'atiga ham shu kalitni qo'shing.
+     ============================================================ */
+  var I18N = {
+    uz: {
+      "meta.title": "Boburbek Akramov — AI va intellektual muhandislik | Portfolio",
+      "a11y.skip": "Asosiy kontentga o‘tish",
+      "a11y.nav": "Asosiy navigatsiya",
+      "a11y.lang": "Sayt tilini tanlash",
+      "a11y.menu": "Menyuni ochish yoki yopish",
+      "a11y.scroll": "Keyingi bo‘limga o‘tish",
+      "nav.home": "Bosh sahifa",
+      "nav.about": "Men haqimda",
+      "nav.skills": "Ko‘nikmalar",
+      "nav.projects": "Loyihalar",
+      "nav.education": "Ta’lim",
+      "nav.experience": "Tajriba",
+      "nav.certificates": "Sertifikatlar",
+      "nav.contact": "Bog‘lanish",
+      "hero.location": "Andijon, O‘zbekiston",
+      "hero.role": "Sun’iy intellekt va intellektual muhandislik",
+      "hero.tagline": "Kompyuter ko‘ruvi | Python dasturchi | Intellektual tizimlar",
+      "hero.lead": "Real muammolarga amaliy yechimlar: kompyuter ko‘ruvi, machine learning va avtomatlashtirish tizimlari.",
+      "hero.btnProjects": "Loyihalarni ko‘rish",
+      "hero.btnContact": "Bog‘lanish",
+      "hero.btnCV": "Rezyumeni yuklab olish",
+      "about.eyebrow": "01 · Men haqimda",
+      "about.title": "Men haqimda",
+      "about.sub": "Intellektual tizimlar yo‘nalishidagi yosh muhandis-dasturchi.",
+      "about.lead": "Men Computer Vision, sun’iy intellekt va intellektual muhandislik tizimlari yo‘nalishida bilim va amaliy tajribamni rivojlantirayotgan yosh muhandis-dasturchiman. Python, OpenCV, YOLO va avtomatlashtirish texnologiyalari yordamida real muammolarga amaliy yechimlar ishlab chiqishga qiziqaman.",
+      "about.infoName": "To‘liq ism",
+      "about.infoLoc": "Joylashuv",
+      "about.infoLocValue": "Andijon, O‘zbekiston",
+      "about.infoEdu": "Ta’lim",
+      "about.infoEduValue": "ADTI — 4-kurs",
+      "about.infoFocus": "Yo‘nalish",
+      "about.infoFocusValue": "Intellektual muhandislik tizimlari",
+      "skills.eyebrow": "02 · Ko‘nikmalar",
+      "skills.title": "Texnik ko‘nikmalar",
+      "skills.sub": "Amaliy loyihalarda foydalanadigan asosiy texnologiyalar va vositalar.",
+      "skills.cat1": "Dasturlash",
+      "skills.cat1Sub": "Tillar va veb texnologiyalar",
+      "skills.cat2": "AI va kompyuter ko‘ruvi",
+      "skills.cat2Sub": "Computer Vision va machine learning",
+      "skills.cat3": "Backend va ma’lumotlar bazasi",
+      "skills.cat3Sub": "API xizmatlari, DB va Telegram botlar",
+      "skills.cat4": "Muhandislik vositalari",
+      "skills.cat4Sub": "Modellashtirish va loyihalash",
+      "projects.eyebrow": "03 · Loyihalar",
+      "projects.title": "Loyihalar",
+      "projects.sub": "AI, kompyuter ko‘ruvi va avtomatlashtirish sohasidagi amaliy ishlarim.",
+      "projects.statusDev": "Ishlab chiqilmoqda",
+      "projects.statusActive": "Faol",
+      "projects.statusConcept": "Konseptsiya",
+      "projects.p1": "Avtomobil g‘ildirak disklarining sifatini Computer Vision texnologiyalari asosida intellektual nazorat qilish tizimi. Loyiha faol ishlab chiqilmoqda: dastlabki bosqichda tajriba maqsadida ochiq “steel defect” (po‘lat nuqsonlari) dataseti asosida dastlabki model o‘qitilgan; keyingi bosqichlarda g‘ildirak disklarining o‘z ma’lumotlar bazasi shakllantiriladi.",
+      "projects.p2": "Sun’iy intellekt, Computer Vision va intellektual muhandislik loyihalarini namoyish qiluvchi shaxsiy portfolio platformasi. HTML, CSS va JavaScript asosida qurilgan bo‘lib, uch tilda (o‘zbek, rus, ingliz) ishlaydi.",
+      "projects.p3": "Telegram platformasi uchun avtomatlashtirish va foydalanuvchi bilan ishlashga mo‘ljallangan botlar: buyruqlar, interaktiv menyular va ma’lumotlarni qayta ishlash funksiyalari.",
+      "projects.p4": "Nemis tilini A1 dan B2 darajagacha o‘rganishga mo‘ljallangan raqamli ta’lim platformasi konsepsiyasi: darajali darslar, mashqlar va o‘z-o‘zini tekshirish vositalari.",
+      "education.eyebrow": "04 · Ta’lim",
+      "education.title": "Ta’lim",
+      "education.sub": "Hozirgi ta’lim muassasam va o‘quv yo‘nalishim.",
+      "education.now": "Hozirgi vaqt",
+      "education.uni": "Andijon davlat texnika instituti (ADTI)",
+      "education.facultyLabel": "Fakultet",
+      "education.faculty": "Intellektual boshqaruv va kompyuter tizimlari",
+      "education.deptLabel": "Kafedra",
+      "education.dept": "Intellektual boshqaruv va robototexnika",
+      "education.courseLabel": "Bosqich",
+      "education.course": "4-kurs",
+      "education.dirLabel": "Yo‘nalish",
+      "education.dir": "Intellektual muhandislik tizimlari",
+      "experience.eyebrow": "05 · Tajriba",
+      "experience.title": "Tajriba",
+      "experience.sub": "Professional faoliyat va amaliyot bosqichlari.",
+      "experience.emptyTitle": "Rasmiy ish tajribasi hozircha kiritilmagan",
+      "experience.emptyDesc": "Amaliy muhandislik va dasturlash tajribamni Loyihalar va Sertifikatlar bo‘limlarida ko‘rishingiz mumkin.",
+      "certificates.eyebrow": "06 · Sertifikatlar",
+      "certificates.title": "Sertifikatlar",
+      "certificates.sub": "Kurslar, treninglar va anjumanlar bo‘yicha rasmiy sertifikatlarim.",
+      "certificates.view": "Ko‘rish",
+      "contact.eyebrow": "07 · Bog‘lanish",
+      "contact.title": "Bog‘lanish",
+      "contact.sub": "Loyihalar, hamkorlik yoki savollar bo‘yicha murojaat qilishingiz mumkin.",
+      "contact.emailLabel": "Email",
+      "contact.emailBtn": "Email yozish",
+      "contact.tgLabel": "Telegram",
+      "contact.tgBtn": "Telegram’da yozish",
+      "contact.phoneLabel": "Telefon",
+      "contact.phoneBtn": "Qo‘ng‘iroq qilish",
+      "contact.location": "Andijon, O‘zbekiston",
+      "contact.copy": "Nusxa olish",
+      "contact.copied": "Nusxalandi!",
+      "contact.copyAria": "Email manzilni nusxa olish",
+      "contact.note": "Eng tez javob olish uchun Telegram yoki email orqali yozing.",
+      "footer.tagline": "AI, kompyuter ko‘ruvi va intellektual muhandislik yo‘nalishidagi shaxsiy portfolio.",
+      "footer.nav": "Bo‘limlar",
+      "footer.socials": "Aloqa",
+      "footer.rights": "Barcha huquqlar himoyalangan.",
+      "footer.built": "HTML · CSS · JavaScript bilan qurilgan"
+    },
+
+    ru: {
+      "meta.title": "Бобурбек Акрамов — AI и интеллектуальная инженерия | Портфолио",
+      "a11y.skip": "Перейти к основному содержимому",
+      "a11y.nav": "Основная навигация",
+      "a11y.lang": "Выбор языка сайта",
+      "a11y.menu": "Открыть или закрыть меню",
+      "a11y.scroll": "Перейти к следующему разделу",
+      "nav.home": "Главная",
+      "nav.about": "Обо мне",
+      "nav.skills": "Навыки",
+      "nav.projects": "Проекты",
+      "nav.education": "Образование",
+      "nav.experience": "Опыт",
+      "nav.certificates": "Сертификаты",
+      "nav.contact": "Контакты",
+      "hero.location": "Андижан, Узбекистан",
+      "hero.role": "Искусственный интеллект и интеллектуальная инженерия",
+      "hero.tagline": "Компьютерное зрение | Python-разработчик | Интеллектуальные системы",
+      "hero.lead": "Практические решения реальных задач: компьютерное зрение, машинное обучение и системы автоматизации.",
+      "hero.btnProjects": "Смотреть проекты",
+      "hero.btnContact": "Связаться",
+      "hero.btnCV": "Скачать резюме",
+      "about.eyebrow": "01 · Обо мне",
+      "about.title": "Обо мне",
+      "about.sub": "Молодой инженер-разработчик в области интеллектуальных систем.",
+      "about.lead": "Я молодой инженер-разработчик, развивающий знания и практический опыт в области Computer Vision, искусственного интеллекта и интеллектуальных инженерных систем. Мне интересно создавать практические решения реальных задач с помощью Python, OpenCV, YOLO и технологий автоматизации.",
+      "about.infoName": "Полное имя",
+      "about.infoLoc": "Локация",
+      "about.infoLocValue": "Андижан, Узбекистан",
+      "about.infoEdu": "Образование",
+      "about.infoEduValue": "АГТИ — 4 курс",
+      "about.infoFocus": "Специализация",
+      "about.infoFocusValue": "Интеллектуальные инженерные системы",
+      "skills.eyebrow": "02 · Навыки",
+      "skills.title": "Технические навыки",
+      "skills.sub": "Основные технологии и инструменты, которые я использую в практических проектах.",
+      "skills.cat1": "Программирование",
+      "skills.cat1Sub": "Языки и веб-технологии",
+      "skills.cat2": "AI и компьютерное зрение",
+      "skills.cat2Sub": "Computer Vision и машинное обучение",
+      "skills.cat3": "Backend и базы данных",
+      "skills.cat3Sub": "API-сервисы, БД и Telegram-боты",
+      "skills.cat4": "Инженерные инструменты",
+      "skills.cat4Sub": "Моделирование и проектирование",
+      "projects.eyebrow": "03 · Проекты",
+      "projects.title": "Проекты",
+      "projects.sub": "Мои практические работы в области AI, компьютерного зрения и автоматизации.",
+      "projects.statusDev": "В разработке",
+      "projects.statusActive": "Активен",
+      "projects.statusConcept": "Концепция",
+      "projects.p1": "Система интеллектуального контроля качества автомобильных колёсных дисков на основе технологий Computer Vision. Проект находится в активной разработке: на начальном этапе экспериментальная модель обучена на открытом датасете дефектов стали (steel defect dataset); в дальнейшем будет сформирована собственная база данных колёсных дисков.",
+      "projects.p2": "Персональная портфолио-платформа, представляющая проекты в области искусственного интеллекта, Computer Vision и интеллектуальной инженерии. Построена на HTML, CSS и JavaScript и работает на трёх языках (узбекский, русский, английский).",
+      "projects.p3": "Боты для платформы Telegram, ориентированные на автоматизацию и взаимодействие с пользователями: команды, интерактивные меню и обработка данных.",
+      "projects.p4": "Концепция цифровой образовательной платформы для изучения немецкого языка с уровня A1 до B2: уровневые уроки, упражнения и инструменты самопроверки.",
+      "education.eyebrow": "04 · Образование",
+      "education.title": "Образование",
+      "education.sub": "Текущее учебное заведение и направление подготовки.",
+      "education.now": "Настоящее время",
+      "education.uni": "Андижанский государственный технический институт (АГТИ)",
+      "education.facultyLabel": "Факультет",
+      "education.faculty": "«Интеллектуальное управление и компьютерные системы»",
+      "education.deptLabel": "Кафедра",
+      "education.dept": "«Интеллектуальное управление и робототехника»",
+      "education.courseLabel": "Курс",
+      "education.course": "4 курс",
+      "education.dirLabel": "Направление",
+      "education.dir": "«Интеллектуальные инженерные системы»",
+      "experience.eyebrow": "05 · Опыт",
+      "experience.title": "Опыт",
+      "experience.sub": "Этапы профессиональной деятельности.",
+      "experience.emptyTitle": "Официальный опыт работы пока не добавлен",
+      "experience.emptyDesc": "Практический опыт в области инженерии и программирования можно посмотреть в разделах «Проекты» и «Сертификаты».",
+      "certificates.eyebrow": "06 · Сертификаты",
+      "certificates.title": "Сертификаты",
+      "certificates.sub": "Официальные сертификаты курсов, тренингов и конференций.",
+      "certificates.view": "Открыть",
+      "contact.eyebrow": "07 · Контакты",
+      "contact.title": "Контакты",
+      "contact.sub": "По проектам, сотрудничеству или любым вопросам — обращайтесь.",
+      "contact.emailLabel": "Email",
+      "contact.emailBtn": "Написать на email",
+      "contact.tgLabel": "Telegram",
+      "contact.tgBtn": "Написать в Telegram",
+      "contact.phoneLabel": "Телефон",
+      "contact.phoneBtn": "Позвонить",
+      "contact.location": "Андижан, Узбекистан",
+      "contact.copy": "Копировать",
+      "contact.copied": "Скопировано!",
+      "contact.copyAria": "Скопировать email-адрес",
+      "contact.note": "Для самого быстрого ответа пишите в Telegram или на email.",
+      "footer.tagline": "Персональное портфолио в области AI, компьютерного зрения и интеллектуальной инженерии.",
+      "footer.nav": "Разделы",
+      "footer.socials": "Связь",
+      "footer.rights": "Все права защищены.",
+      "footer.built": "Создано на HTML · CSS · JavaScript"
+    },
+
+    en: {
+      "meta.title": "Boburbek Akramov — AI & Intelligent Engineering | Portfolio",
+      "a11y.skip": "Skip to main content",
+      "a11y.nav": "Main navigation",
+      "a11y.lang": "Website language selection",
+      "a11y.menu": "Open or close menu",
+      "a11y.scroll": "Go to next section",
+      "nav.home": "Home",
+      "nav.about": "About",
+      "nav.skills": "Skills",
+      "nav.projects": "Projects",
+      "nav.education": "Education",
+      "nav.experience": "Experience",
+      "nav.certificates": "Certificates",
+      "nav.contact": "Contact",
+      "hero.location": "Andijan, Uzbekistan",
+      "hero.role": "Artificial Intelligence & Intelligent Engineering",
+      "hero.tagline": "Computer Vision | Python Developer | Intelligent Systems",
+      "hero.lead": "Practical solutions to real-world problems: computer vision, machine learning and automation systems.",
+      "hero.btnProjects": "View Projects",
+      "hero.btnContact": "Contact Me",
+      "hero.btnCV": "Download CV",
+      "about.eyebrow": "01 · About",
+      "about.title": "About Me",
+      "about.sub": "A young engineer-developer in the field of intelligent systems.",
+      "about.lead": "I am a young engineer-developer building my knowledge and practical experience in Computer Vision, artificial intelligence and intelligent engineering systems. I am interested in creating practical solutions to real-world problems using Python, OpenCV, YOLO and automation technologies.",
+      "about.infoName": "Full name",
+      "about.infoLoc": "Location",
+      "about.infoLocValue": "Andijan, Uzbekistan",
+      "about.infoEdu": "Education",
+      "about.infoEduValue": "ADTI — 4th year",
+      "about.infoFocus": "Focus",
+      "about.infoFocusValue": "Intelligent Engineering Systems",
+      "skills.eyebrow": "02 · Skills",
+      "skills.title": "Technical Skills",
+      "skills.sub": "Core technologies and tools I use in practical projects.",
+      "skills.cat1": "Programming",
+      "skills.cat1Sub": "Languages & web technologies",
+      "skills.cat2": "AI & Computer Vision",
+      "skills.cat2Sub": "Computer Vision & Machine Learning",
+      "skills.cat3": "Backend & Database",
+      "skills.cat3Sub": "API services, databases & Telegram bots",
+      "skills.cat4": "Engineering Tools",
+      "skills.cat4Sub": "Modeling & design",
+      "projects.eyebrow": "03 · Projects",
+      "projects.title": "Projects",
+      "projects.sub": "My practical work in AI, computer vision and automation.",
+      "projects.statusDev": "In Development",
+      "projects.statusActive": "Active",
+      "projects.statusConcept": "Concept",
+      "projects.p1": "An intelligent quality-control system for automotive wheel discs based on Computer Vision technologies. The project is actively under development: at the initial stage, an experimental model was trained on an open steel-defect dataset; a dedicated wheel-disc dataset will be built in future iterations.",
+      "projects.p2": "A personal portfolio platform showcasing projects in artificial intelligence, Computer Vision and intelligent engineering. Built with HTML, CSS and JavaScript, and available in three languages (Uzbek, Russian, English).",
+      "projects.p3": "Bots for the Telegram platform focused on automation and user interaction: commands, interactive menus and data processing.",
+      "projects.p4": "A digital education platform concept for learning German from A1 to B2: level-based lessons, exercises and self-assessment tools.",
+      "education.eyebrow": "04 · Education",
+      "education.title": "Education",
+      "education.sub": "My current institution and field of study.",
+      "education.now": "Present",
+      "education.uni": "Andijan State Technical Institute (ADTI)",
+      "education.facultyLabel": "Faculty",
+      "education.faculty": "“Intellectual Control and Computer Systems”",
+      "education.deptLabel": "Department",
+      "education.dept": "“Intellectual Control and Robotics”",
+      "education.courseLabel": "Year",
+      "education.course": "4th year",
+      "education.dirLabel": "Specialization",
+      "education.dir": "“Intelligent Engineering Systems”",
+      "experience.eyebrow": "05 · Experience",
+      "experience.title": "Experience",
+      "experience.sub": "Professional and practical milestones.",
+      "experience.emptyTitle": "Official work experience is not added yet",
+      "experience.emptyDesc": "You can see my hands-on engineering and programming experience in the Projects and Certificates sections.",
+      "certificates.eyebrow": "06 · Certificates",
+      "certificates.title": "Certificates",
+      "certificates.sub": "Official certificates from courses, trainings and conferences.",
+      "certificates.view": "View",
+      "contact.eyebrow": "07 · Contact",
+      "contact.title": "Contact",
+      "contact.sub": "For projects, collaboration or any questions — feel free to reach out.",
+      "contact.emailLabel": "Email",
+      "contact.emailBtn": "Write an Email",
+      "contact.tgLabel": "Telegram",
+      "contact.tgBtn": "Message on Telegram",
+      "contact.phoneLabel": "Phone",
+      "contact.phoneBtn": "Call Now",
+      "contact.location": "Andijan, Uzbekistan",
+      "contact.copy": "Copy",
+      "contact.copied": "Copied!",
+      "contact.copyAria": "Copy email address",
+      "contact.note": "For the fastest reply, message me on Telegram or by email.",
+      "footer.tagline": "A personal portfolio in AI, computer vision and intelligent engineering.",
+      "footer.nav": "Sections",
+      "footer.socials": "Get in touch",
+      "footer.rights": "All rights reserved.",
+      "footer.built": "Built with HTML · CSS · JavaScript"
+    }
+  };
+
+  var LANG_KEY = 'ba-portfolio-lang';
+  var EMAIL = 'akromovbobur66@gmail.com';
+  var currentLang = 'uz';
+
+  /* ============================================================
+     2. TILNI ANIQLASH VA QO'LLASH
+     - localStorage'da saqlangan til → brauzer tili → UZ
+     ============================================================ */
+  function detectLang() {
+    var saved = null;
+    try { saved = localStorage.getItem(LANG_KEY); } catch (e) { /* private mode */ }
+    if (saved && I18N[saved]) return saved;
+    var bl = (navigator.language || navigator.userLanguage || '').toLowerCase();
+    if (bl.indexOf('uz') === 0) return 'uz';
+    if (bl.indexOf('ru') === 0) return 'ru';
+    if (bl.indexOf('en') === 0) return 'en';
+    return 'uz';
+  }
+
+  function applyLang(lang) {
+    var dict = I18N[lang];
+    if (!dict) return;
+    currentLang = lang;
+
+    document.documentElement.setAttribute('lang', lang);
+    document.title = dict['meta.title'];
+
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute('data-i18n');
+      if (dict[key] != null) nodes[i].textContent = dict[key];
+    }
+    var ariaNodes = document.querySelectorAll('[data-i18n-aria]');
+    for (var j = 0; j < ariaNodes.length; j++) {
+      var akey = ariaNodes[j].getAttribute('data-i18n-aria');
+      if (dict[akey] != null) ariaNodes[j].setAttribute('aria-label', dict[akey]);
+    }
+
+    var btns = document.querySelectorAll('.lang-btn');
+    for (var k = 0; k < btns.length; k++) {
+      var on = btns[k].getAttribute('data-lang') === lang;
+      btns[k].classList.toggle('active', on);
+      btns[k].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* ignore */ }
+  }
+
+  var langBtns = document.querySelectorAll('.lang-btn');
+  for (var b = 0; b < langBtns.length; b++) {
+    langBtns[b].addEventListener('click', function () {
+      var l = this.getAttribute('data-lang');
+      if (l && I18N[l] && l !== currentLang) applyLang(l);
+    });
+  }
+
+  /* ============================================================
+     3. HEADER: scroll holati + mobil menyu
+     ============================================================ */
+  var header = document.getElementById('navbar');
+  function onScroll() {
+    header.classList.toggle('scrolled', window.scrollY > 24);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var burger = document.getElementById('burger');
+  var navMenu = document.getElementById('navMenu');
+  function closeMenu() {
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+  }
+  burger.addEventListener('click', function () {
+    var open = document.body.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var menuLinks = navMenu.querySelectorAll('.nav-link');
+  for (var m = 0; m < menuLinks.length; m++) {
+    menuLinks[m].addEventListener('click', closeMenu);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeMenu();
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 900) closeMenu();
+  });
+
+  /* ============================================================
+     4. Scroll spy — aktiv bo'lim nav'da ajralib turadi
+     ============================================================ */
+  var spyLinks = {};
+  for (var s = 0; s < menuLinks.length; s++) {
+    spyLinks[menuLinks[s].getAttribute('href').slice(1)] = menuLinks[s];
+  }
+  var sections = document.querySelectorAll('main section[id]');
+  function setActive(id) {
+    for (var key in spyLinks) {
+      if (Object.prototype.hasOwnProperty.call(spyLinks, key)) {
+        spyLinks[key].classList.toggle('active', key === id);
+      }
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) setActive(entries[i].target.id);
+      }
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    for (var t = 0; t < sections.length; t++) spy.observe(sections[t]);
+  }
+
+  /* ============================================================
+     5. Scroll reveal animatsiyalari (kichik ketma-ketlik bilan)
+     ============================================================ */
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function (entries, obs) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          var el = entries[i].target;
+          el.classList.add('revealed');
+          (function (node) {
+            window.setTimeout(function () { node.style.transitionDelay = ''; }, 1100);
+          })(el);
+          obs.unobserve(el);
+        }
+      }
+    }, { threshold: 0.12 });
+    for (var r = 0; r < revealEls.length; r++) {
+      var parent = revealEls[r].parentElement;
+      var idx = 0;
+      if (parent) {
+        var sibs = parent.querySelectorAll(':scope > [data-reveal]');
+        for (var q = 0; q < sibs.length; q++) { if (sibs[q] === revealEls[r]) { idx = q; break; } }
+      }
+      revealEls[r].style.transitionDelay = Math.min(idx * 80, 400) + 'ms';
+      revealObserver.observe(revealEls[r]);
+    }
+  } else {
+    for (var f = 0; f < revealEls.length; f++) revealEls[f].classList.add('revealed');
+  }
+
+  /* ============================================================
+     6. Email nusxa olish tugmasi
+     ============================================================ */
+  var copyBtn = document.getElementById('copyEmail');
+  var copyLabel = document.getElementById('copyEmailLabel');
+  if (copyBtn && copyLabel) {
+    var copyTimer = null;
+    copyBtn.addEventListener('click', function () {
+      function done(ok) {
+        copyLabel.textContent = I18N[currentLang][ok ? 'contact.copied' : 'contact.copy'];
+        if (copyTimer) window.clearTimeout(copyTimer);
+        copyTimer = window.setTimeout(function () {
+          copyLabel.textContent = I18N[currentLang]['contact.copy'];
+        }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(EMAIL).then(function () { done(true); }, function () { done(false); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = EMAIL;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        done(ok);
+      }
+    });
+  }
+
+  /* ============================================================
+     7. Yil va boshlang'ich til
+     ============================================================ */
+  document.getElementById('year').textContent = String(new Date().getFullYear());
+  applyLang(detectLang());
+})();
+</script>
+</body>
+</html>
